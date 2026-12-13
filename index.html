@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+  ================================================================
+  REVIEW CREW — one-page website
+  ================================================================
+  HOW TO EDIT THIS FILE (no coding needed):
+  - Search (Ctrl+F / Cmd+F) for "EDIT THIS" to find every spot you must change.
+  - Only change the words BETWEEN tags. Example:
+        <h1>Change these words</h1>   <- change "Change these words" only
+  - Don't delete anything that starts with < and ends with >.
+  - Each part of the page starts with a "SECTION:" comment.
+  - Save the file, then refresh the page in your browser to see your change.
+  ================================================================
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- EDIT THIS: the title shown in the browser tab and on Google -->
+  <title>Review Crew | Google review replies for Calgary plumbers, HVAC, roofers and electricians</title>
+  <meta name="claude:search" content="One-page website for Review Crew, a small Calgary service that answers Google reviews for plumbers, furnace and HVAC companies, roofers and electricians. Visitors read about the service, try a free Google profile score check, see simple pricing and FAQs, and request three free review replies. Warm cream and navy design with an amber hard-hat logo, bold headlines with italic accents, and gentle scroll animations." />
+
+  <!-- EDIT THIS: the short description Google may show under your link -->
+  <meta name="description" content="Two Calgary guys who answer Google reviews and keep Business Profiles up to date for plumbers, HVAC, roofers and electricians. Check your profile free and get 3 free review replies." />
+  <meta name="theme-color" content="#1E2B3A" />
+  <meta name="google-site-verification" content="an9NKwy84r-2QSHY5lGzjr-63LxgGLyR4zWJJ-hZnyY" />
+
+  <!-- Browser-tab icon (the Review Crew logo, built in) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22%3E%3Crect width=%22120%22 height=%22120%22 rx=%2228%22 fill=%22%231E2B3A%22/%3E%3Cg transform=%22translate%285.6 6%29 scale%28.9%29%22%3E%3Cpath d=%22M20 70 C20 40 38 18 60 18 C82 18 100 40 100 70 Z%22 fill=%22%23F2A93B%22/%3E %3Cpath d=%22M53 19.5 C55 19 58 18.6 60 18.6 C62 18.6 65 19 67 19.5 L67 62 a7 7 0 0 1 -14 0 Z%22 fill=%22%23F8C978%22/%3E %3Cpath d=%22M12 68 H108 a8 8 0 0 1 0 16 H48 L28 102 V84 H12 a8 8 0 0 1 0-16 Z%22 fill=%22%23F2A93B%22/%3E%3C/g%3E%3C/svg%3E" />
+
+  <!--
+    LINK PREVIEWS + GOOGLE (launch checklist #5, #7, #8)
+    Web address: https://reviewcrew.pages.dev (free from Cloudflare Pages). If the address
+    changes, replace it everywhere in this file, sitemap.xml and robots.txt.
+  -->
+  <link rel="canonical" href="https://reviewcrew.pages.dev/" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Review Crew" />
+  <meta property="og:title" content="Review Crew: Google review replies for Calgary trades" />
+  <meta property="og:description" content="You fix the furnace. We answer the reviews. Get 3 free replies to your real Google reviews." />
+  <meta property="og:url" content="https://reviewcrew.pages.dev/" />
+  <meta property="og:image" content="https://reviewcrew.pages.dev/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Structured data: tells Google who you are and where. EDIT THIS: phone, email, url. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Review Crew",
+    "description": "Google review replies and Google Business Profile care for plumbers, HVAC companies, roofers and electricians in Calgary.",
+    "url": "https://reviewcrew.pages.dev/",
+    "logo": "https://reviewcrew.pages.dev/apple-touch-icon.png",
+    "image": "https://reviewcrew.pages.dev/og-image.jpg",
+    "telephone": "+1-403-606-0900",
+    "email": "reviewcrew.calgary@gmail.com",
+    "areaServed": { "@type": "City", "name": "Calgary" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Calgary", "addressRegion": "AB", "addressCountry": "CA" },
+    "founder": [ { "@type": "Person", "name": "Alex Polukeyev" }, { "@type": "Person", "name": "Josh Boutilier" } ],
+    "priceRange": "$149-$450 CAD"
+  }
+  </script>
+
+  <!--
+    ANALYTICS (launch checklist #12): Cloudflare Web Analytics is free and uses no cookies,
+    so you don't need a cookie banner. To turn it on:
+      1. Sign up free at cloudflare.com > Web Analytics > Add a site
+      2. Copy the token it gives you
+      3. Paste it in place of YOUR_CLOUDFLARE_TOKEN below and delete the two lines marked DELETE
+  -->
+  <!-- DELETE THIS LINE
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "YOUR_CLOUDFLARE_TOKEN"}'></script>
+  DELETE THIS LINE -->
+
+  <!-- Fonts (from Google Fonts). Plus Jakarta Sans = headings, Instrument Serif = the italic accent words, Public Sans = body text. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!--
+    STYLES: all the styling lives in styles.css (built from tailwind.config.js).
+    Changing words, links, prices or photos? No rebuild needed.
+    Adding new design classes or changing brand colours? Ask Claude to
+    "rebuild styles.css" and replace the file.
+  -->
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js')</script>
+  <style>
+    :root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+    html { scroll-behavior: smooth; }
+
+    /* Press feedback: anything you click shrinks slightly, so it feels like it heard you */
+    .press { transition: transform 160ms var(--ease-out), background-color 150ms ease, border-color 150ms ease, color 150ms ease; }
+    .press:active { transform: scale(0.97); }
+
+    /* ===== TYPE: italic serif accent words inside headings ===== */
+    .accent { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400;
+              font-size: 1.1em; letter-spacing: -0.01em; line-height: 0.9; }
+
+    /* ===== HERO: headline lines rise out of a mask, one after another ===== */
+    .line { display: block; overflow: hidden; padding: 0 .12em .1em 0; margin-bottom: -.1em; }
+    .line > span { display: inline-block; }
+    .js .line > span { transform: translateY(108%); animation: lineUp 1000ms var(--ease-out) forwards; }
+    .js .line:nth-child(2) > span { animation-delay: 110ms; }
+    @keyframes lineUp { to { transform: translateY(0); } }
+    .js .hero-in { opacity: 0; transform: translateY(14px); animation: heroIn 800ms var(--ease-out) forwards; }
+    @keyframes heroIn { to { opacity: 1; transform: none; } }
+
+    /* ===== SCROLL REVEALS: blocks fade up + un-blur as they arrive ===== */
+    .js [data-reveal] { opacity: 0; transform: translateY(22px); filter: blur(6px);
+      transition: opacity 800ms var(--ease-out), transform 800ms var(--ease-out), filter 800ms var(--ease-out);
+      transition-delay: var(--d, 0ms); }
+    .js [data-reveal].is-in { opacity: 1; transform: none; filter: blur(0); }
+
+    /* Steps: the connecting line draws itself across */
+    .step-line { transform: scaleX(0); transform-origin: left; transition: transform 1400ms cubic-bezier(0.77, 0, 0.175, 1) 300ms; }
+    .is-in .step-line, .no-motion .step-line { transform: scaleX(1); }
+
+    /* ===== TRADES BANNER: slow, constant scroll ===== */
+    .marquee { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+    .marquee-wrap:hover .marquee { animation-play-state: paused; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    /* ===== HERO CARD: tilts gently toward the mouse ===== */
+    .tilt { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); will-change: transform; }
+
+    /* ===== Small things ===== */
+    .arrow { transition: transform 200ms var(--ease-out); }
+    header { transition: box-shadow 300ms ease, background-color 300ms ease; }
+    header.scrolled { box-shadow: 0 8px 24px -18px rgba(30,43,58,.5); }
+    @media (hover: hover) and (pointer: fine) {
+      a:hover > .arrow, button:hover > .arrow { transform: translateX(4px); }
+      .lift { transition: transform 300ms var(--ease-out), box-shadow 300ms var(--ease-out); }
+      .lift:hover { transform: translateY(-6px); box-shadow: 0 22px 40px -26px rgba(30,43,58,.55); }
+    }
+
+    /* FAQ answers fade and settle in when opened */
+    details[open] > p { animation: faqIn 220ms var(--ease-out); }
+    @keyframes faqIn { from { opacity: 0; transform: translateY(-4px); } }
+    .faq-icon { transition: transform 200ms var(--ease-out); }
+    ::selection { background: #F2A93B; color: #1E2B3A; }
+    :focus-visible { outline: 3px solid #F2A93B; outline-offset: 3px; border-radius: 6px; }
+    .num { font-variant-numeric: tabular-nums; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+
+    /* FAQ: rotate the + into an x when a question is open */
+    details[open] .faq-icon { transform: rotate(45deg); }
+    details summary::-webkit-details-marker { display: none; }
+
+    /* Sliders in the Profile Check */
+    input[type=range] { accent-color: #F2A93B; height: 32px; cursor: pointer; }
+
+    /* Choice chips in the Profile Check */
+    .chip input { position: absolute; opacity: 0; pointer-events: none; }
+    .chip span { display: block; padding: .55rem .9rem; border: 1.5px solid #E4D9C4; border-radius: 999px; background: #fff;
+                 font-weight: 600; font-size: .9rem; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 160ms var(--ease-out); }
+    .chip input + span:active { transform: scale(0.96); }
+    @media (hover: hover) and (pointer: fine) { .chip span:hover { border-color: #1E2B3A; } }
+    .chip input:checked + span { background: #1E2B3A; border-color: #1E2B3A; color: #FBF6EC; }
+    .chip input:focus-visible + span { outline: 3px solid #F2A93B; outline-offset: 2px; }
+
+    /* THE ONE ANIMATION: in the hero, the owner's reply appears under the review. */
+    .reply-in { clip-path: inset(0 0 100% 0); opacity: 0; filter: blur(6px); transform: translateY(-6px);
+                animation: replyIn 900ms var(--ease-out) 1.1s forwards; }
+    @keyframes replyIn { to { clip-path: inset(0 0 0 0); opacity: 1; filter: blur(0); transform: none; } }
+    .status-old { animation: fadeOut .3s ease-out 1.1s forwards; }
+    .status-new { opacity: 0; animation: fadeIn .4s ease-out 1.5s forwards; }
+    @keyframes fadeOut { to { opacity: 0; } }
+    @keyframes fadeIn { to { opacity: 1; } }
+
+    /* Score dial in the Profile Check */
+    .dial { transition: stroke-dashoffset 300ms var(--ease-out), stroke 200ms ease; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reply-in { clip-path: none; filter: none; transform: none; animation: fadeIn 400ms ease 1.1s forwards; }
+      .press:active, .chip input + span:active { transform: none; }
+      details[open] > p { animation: fadeOnly 200ms ease; }
+      @keyframes fadeOnly { from { opacity: 0; } }
+      .dial { transition: stroke 200ms ease; }
+      .js .line > span { transform: none; animation: none; }
+      .js .hero-in { transform: none; animation: fadeOnly 500ms ease forwards; }
+      .js [data-reveal] { transform: none; filter: none; transition: opacity 500ms ease; }
+      .step-line { transform: scaleX(1); transition: none; }
+      .marquee { animation: none; }
+      .tilt { transform: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-cream text-navy font-sans antialiased">
+
+  <!-- Reusable icons (drawn once, used with <use href="#...">) -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <symbol id="i-check" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 20 20"><path d="M10 1.8l2.5 5.1 5.6.8-4.05 3.95.95 5.6L10 14.6l-5 2.65.95-5.6L1.9 7.7l5.6-.8z" fill="currentColor"/></symbol>
+    <symbol id="i-x" viewBox="0 0 20 20"><path d="M5.5 5.5l9 9m0-9l-9 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 20 20"><path d="M6.6 2.5H4.4c-.9 0-1.6.8-1.5 1.7.6 6.4 5.9 11.7 12.3 12.3.9.1 1.7-.6 1.7-1.5v-2.2c0-.6-.4-1.1-1-1.3l-2.6-.7c-.5-.1-1 0-1.3.4l-1 1.2c-2-1-3.7-2.7-4.7-4.7l1.2-1c.4-.3.5-.8.4-1.3l-.7-2.6c-.2-.6-.7-1-1.3-1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M4 10h11m-4-4.5L15.5 10 11 14.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <!-- ============================================================
+       SECTION: TOP BAR (logo + menu)
+       ============================================================ -->
+  <header class="sticky top-0 z-30 bg-cream/90 backdrop-blur-md border-b border-line">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <!-- LOGO: chat bubble (a reply) + hard hat (the crew) + star (a review), then the name. -->
+      <a href="#top" class="flex items-center gap-2 sm:gap-2.5 shrink-0 whitespace-nowrap font-display text-[1.2rem] sm:text-[1.35rem] font-extrabold tracking-tight" aria-label="Review Crew, back to top">
+        <svg width="38" height="38" class="w-8 h-8 sm:w-[38px] sm:h-[38px]" viewBox="0 0 120 120" aria-hidden="true"><path d="M20 70 C20 40 38 18 60 18 C82 18 100 40 100 70 Z" fill="#F2A93B"/>
+<path d="M53 19.5 C55 19 58 18.6 60 18.6 C62 18.6 65 19 67 19.5 L67 62 a7 7 0 0 1 -14 0 Z" fill="#F8C978"/>
+<path d="M12 68 H108 a8 8 0 0 1 0 16 H48 L28 102 V84 H12 a8 8 0 0 1 0-16 Z" fill="#F2A93B"/></svg>
+        <!-- EDIT THIS: business name -->
+        <span class="tracking-[-0.035em]">review <span class="text-amberdk">crew</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-[15px] font-medium text-stone" aria-label="Main">
+        <a href="#check" class="py-2 hover:text-navy transition-colors">Free profile check</a>
+        <a href="#how" class="py-2 hover:text-navy transition-colors">How it works</a>
+        <a href="#pricing" class="py-2 hover:text-navy transition-colors">Pricing</a>
+        <a href="#faq" class="py-2 hover:text-navy transition-colors">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-2.5 sm:gap-5">
+        <!-- Business phone: 403-606-0900 (number on wider screens, tap-to-call button on phones) -->
+        <a href="tel:+14036060900" class="sm:hidden inline-flex items-center justify-center h-10 w-10 rounded-md border border-line text-navy press" aria-label="Call 403-606-0900"><svg width="20" height="20" aria-hidden="true"><use href="#i-phone"/></svg></a>
+        <a href="tel:+14036060900" class="hidden sm:block py-2 text-[15px] font-semibold hover:text-amberdk">403-606-0900</a>
+        <a href="#free-replies" class="whitespace-nowrap bg-navy hover:bg-navy2 text-cream font-semibold text-sm px-3.5 sm:px-4 py-2.5 rounded-md press">
+          <span class="sm:hidden">Free replies</span><span class="hidden sm:inline">Get 3 free replies</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============================================================
+         SECTION: HERO (headline + the review-and-reply animation)
+         ============================================================ -->
+    <section class="max-w-6xl mx-auto px-5 pt-14 pb-20 md:pt-24 md:pb-28 grid md:grid-cols-12 gap-12 md:gap-10 items-center">
+
+      <div class="md:col-span-7">
+        <h1 class="font-display font-extrabold text-[2.7rem] leading-[1.02] md:text-[4.4rem] tracking-[-0.03em] mb-7">
+          <span class="line"><span>You fix the furnace.</span></span>
+          <span class="line"><span class="text-amberdk">We answer <span class="accent">the reviews.</span></span></span>
+        </h1>
+        <!-- EDIT THIS: the intro paragraph -->
+        <p class="hero-in text-lg md:text-xl text-stone leading-relaxed max-w-[34rem] mb-9" style="animation-delay:380ms">
+          We're Alex and Josh from Calgary. We answer Google reviews for plumbers, furnace guys, roofers and electricians, so you don't have to do it from the truck at night. Send us your business name and we'll write replies to 3 of your reviews, free.
+        </p>
+
+        <div class="hero-in flex flex-col sm:flex-row gap-3 mb-10" style="animation-delay:480ms">
+          <a href="#free-replies" class="inline-flex items-center justify-center gap-2 bg-amber hover:bg-[#E89A25] text-navy font-bold px-6 py-4 rounded-md press">
+            Get my 3 free replies
+            <svg class="arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a href="#check" class="inline-flex items-center justify-center gap-2 border-2 border-navy/15 hover:border-navy text-navy font-semibold px-6 py-[0.9rem] rounded-md press">
+            Check my profile in 60 seconds
+          </a>
+        </div>
+
+        <p class="hero-in text-[15px] text-stone" style="animation-delay:560ms">Based in Calgary. No contracts, and we never need your Google password.</p>
+      </div>
+
+      <!-- Hero visual: a Google-style review, then the owner's reply slides in.
+           Made-up example so owners see what they get. -->
+      <div class="md:col-span-5 hero-in" style="animation-delay:250ms">
+        <figure class="relative tilt" id="tilt">
+          <div class="bg-white rounded-lg border border-line shadow-[0_10px_30px_-18px_rgba(30,43,58,.5)] p-6">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-full bg-[#DCE7DF] text-sage font-bold grid place-items-center" aria-hidden="true">D</div>
+              <div class="flex-1">
+                <p class="font-semibold leading-tight">Dana K.</p>
+                <p class="text-sm text-stone">2 days ago</p>
+              </div>
+              <div class="flex text-amber" role="img" aria-label="5 out of 5 stars">
+                <svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg>
+              </div>
+            </div>
+            <p class="text-[15px] leading-relaxed mb-5">Furnace quit at 11 p.m. in a cold snap. They had a tech here before midnight, fixed it, and cleaned up after. Fair price too.</p>
+
+            <!-- Status line: swaps from "no reply" to "replied" during the animation -->
+            <div class="relative h-6 mb-3 text-sm font-semibold">
+              <p class="status-old absolute inset-0 flex items-center gap-1.5 text-brick">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg>No reply from the owner
+              </p>
+              <p class="status-new absolute inset-0 flex items-center gap-1.5 text-sage">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Owner replied
+              </p>
+            </div>
+
+            <div class="reply-in rounded-2xl bg-sand/70 p-4">
+              <p class="text-xs font-bold uppercase tracking-wide text-stone mb-1.5">Response from the owner</p>
+              <p class="text-[15px] leading-relaxed">Thanks, Dana. No one should be without heat at midnight in December, so we're glad we could get there fast. Stay warm, and call us anytime. Mike, Owner</p>
+            </div>
+          </div>
+          <figcaption class="text-xs text-stone mt-3 text-center">Example only. Every reply is written for the real review.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION: TRADES BANNER (slow scrolling list). EDIT THIS: the words in the list.
+         ============================================================ -->
+    <div class="marquee-wrap border-y border-line overflow-hidden py-5" aria-label="We work with plumbers, furnace and HVAC companies, roofers and electricians in Calgary, Airdrie, Cochrane, Okotoks and Chestermere.">
+      <div class="marquee" aria-hidden="true"><div class="flex"><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Plumbers</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Furnace &amp; HVAC</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Roofers</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Electricians</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Calgary</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Airdrie</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Cochrane</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Okotoks</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Chestermere</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span></div><div class="flex"><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Plumbers</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Furnace &amp; HVAC</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Roofers</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Electricians</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Calgary</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Airdrie</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Cochrane</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Okotoks</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span><span class="flex items-center gap-8 pr-8"><span class="accent text-[2rem] md:text-[2.4rem] text-navy/80 whitespace-nowrap">Chestermere</span><svg width="18" height="18" class="text-amber shrink-0" aria-hidden="true"><use href="#i-star"/></svg></span></div></div>
+    </div>
+
+    <!-- ============================================================
+         SECTION: FREE PROFILE CHECK (the free tool / "app")
+         The owner answers 6 quick questions and gets a score out of 100,
+         plus the 3 biggest fixes. Nothing is sent anywhere until they
+         fill in the form further down. The score is copied into the form.
+         ============================================================ -->
+    <section id="check" class="bg-navy text-cream scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-5 py-20 md:py-24">
+        <div class="max-w-2xl mb-12">
+          <h2 class="font-display font-extrabold text-3xl md:text-[2.75rem] leading-[1.1] tracking-[-0.018em] mb-4">How does your Google profile look to <span class="accent text-amber">a new customer?</span></h2>
+          <p class="text-cream/75 text-lg leading-relaxed">Open your listing on Google Maps, answer six quick questions, and get a score with your three biggest fixes. Free, nothing to sign up for.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+          <!-- Questions -->
+          <form id="check-form" class="min-w-0 lg:col-span-7 bg-cream text-navy rounded-lg p-6 md:p-8 space-y-7" onsubmit="return false" aria-label="Profile check questions">
+
+            <div>
+              <label for="q-reviews" class="flex justify-between items-baseline font-semibold mb-2">
+                <span>How many Google reviews do you have?</span>
+                <output id="o-reviews" for="q-reviews" class="num font-display font-extrabold text-xl">40</output>
+              </label>
+              <input id="q-reviews" type="range" min="0" max="300" step="5" value="40" class="w-full" />
+            </div>
+
+            <div>
+              <label for="q-unanswered" class="flex justify-between items-baseline font-semibold mb-1">
+                <span>Of your last 10 reviews, how many have no reply?</span>
+                <output id="o-unanswered" for="q-unanswered" class="num font-display font-extrabold text-xl">6</output>
+              </label>
+              <p class="text-sm text-stone mb-2">A reply shows as "Response from the owner" under the review.</p>
+              <input id="q-unanswered" type="range" min="0" max="10" step="1" value="6" class="w-full" />
+            </div>
+
+            <fieldset>
+              <legend class="font-semibold mb-2.5">When did you last post an update on your profile?</legend>
+              <div class="flex flex-wrap gap-2">
+                <label class="chip relative"><input type="radio" name="post" value="15" /><span>This month</span></label>
+                <label class="chip relative"><input type="radio" name="post" value="8" /><span>1–3 months ago</span></label>
+                <label class="chip relative"><input type="radio" name="post" value="3" /><span>Longer ago</span></label>
+                <label class="chip relative"><input type="radio" name="post" value="0" checked /><span>Never / not sure</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="font-semibold mb-2.5">How many photos are on your profile?</legend>
+              <div class="flex flex-wrap gap-2">
+                <label class="chip relative"><input type="radio" name="photos" value="3" checked /><span>Under 10</span></label>
+                <label class="chip relative"><input type="radio" name="photos" value="9" /><span>10–29</span></label>
+                <label class="chip relative"><input type="radio" name="photos" value="15" /><span>30 or more</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="font-semibold mb-2.5">Does your profile have a business description?</legend>
+              <div class="flex flex-wrap gap-2">
+                <label class="chip relative"><input type="radio" name="desc" value="15" /><span>Yes, a good one</span></label>
+                <label class="chip relative"><input type="radio" name="desc" value="7" checked /><span>A short one</span></label>
+                <label class="chip relative"><input type="radio" name="desc" value="0" /><span>No</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="font-semibold mb-2.5">Are your hours listed and correct?</legend>
+              <div class="flex flex-wrap gap-2">
+                <label class="chip relative"><input type="radio" name="hours" value="10" checked /><span>Yes</span></label>
+                <label class="chip relative"><input type="radio" name="hours" value="0" /><span>No / not sure</span></label>
+              </div>
+            </fieldset>
+
+            <!-- Phones only: live score bar that stays in view while answering -->
+            <a href="#result" class="lg:hidden sticky bottom-3 flex items-center justify-between gap-3 bg-navy text-cream rounded-md px-4 py-3 shadow-[0_10px_30px_-10px_rgba(30,43,58,.6)]">
+              <span class="font-semibold">Your score: <span id="score-mini" class="num font-display font-extrabold text-amber">0</span>/100</span>
+              <span class="text-sm text-cream/80">See your fixes</span>
+            </a>
+          </form>
+
+          <!-- Result (updates live) -->
+          <div id="result" class="min-w-0 lg:col-span-5 lg:sticky lg:top-24 scroll-mt-20" aria-live="polite">
+            <div class="bg-navy2 rounded-lg p-6 md:p-8">
+              <div class="flex items-center gap-4 sm:gap-6 mb-6">
+                <svg viewBox="0 0 128 128" class="shrink-0 w-24 h-24 sm:w-32 sm:h-32" aria-hidden="true">
+                  <circle cx="64" cy="64" r="54" fill="none" stroke="rgba(251,246,236,.12)" stroke-width="12"/>
+                  <circle id="dial" class="dial" cx="64" cy="64" r="54" fill="none" stroke="#F2A93B" stroke-width="12" stroke-linecap="round"
+                          stroke-dasharray="339.3" stroke-dashoffset="339.3" transform="rotate(-90 64 64)"/>
+                </svg>
+                <div>
+                  <p class="text-cream/70 text-sm font-semibold mb-1">Your profile score</p>
+                  <p class="font-display font-extrabold text-5xl num leading-none"><span id="score">0</span><span class="text-cream/50 text-2xl">/100</span></p>
+                  <p id="verdict" class="font-semibold mt-2 text-amber">Checking...</p>
+                </div>
+              </div>
+
+              <p class="font-semibold mb-3">Your 3 biggest fixes</p>
+              <ol id="fixes" class="space-y-3 text-[15px] text-cream/85 mb-7"></ol>
+
+              <a href="#free-replies" id="check-cta" class="flex items-center justify-center gap-2 w-full bg-amber hover:bg-[#E89A25] text-navy font-bold py-4 rounded-md press">
+                Fix it: get 3 free replies
+                <svg class="arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+              <p class="text-xs text-cream/70 mt-3 leading-relaxed">A rough guide based on Google's published tips for local businesses, not Google's own formula.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION: WHO WE ARE (real people = trust)
+         The two circles show initials (no photos on purpose).
+         ============================================================ -->
+    <section class="max-w-6xl mx-auto px-5 pt-20 md:pt-28">
+      <div class="grid md:grid-cols-12 gap-10 items-start">
+        <div class="md:col-span-5 flex gap-5">
+          <figure class="text-center">
+            <div class="w-20 h-20 rounded-full bg-sand border border-line grid place-items-center font-display font-bold text-xl text-stone" aria-hidden="true">AP</div>
+            <figcaption class="mt-2 text-sm font-semibold">Alex Polukeyev</figcaption>
+          </figure>
+          <figure class="text-center">
+            <div class="w-20 h-20 rounded-full bg-sand border border-line grid place-items-center font-display font-bold text-xl text-stone" aria-hidden="true">JB</div>
+            <figcaption class="mt-2 text-sm font-semibold">Josh Boutilier</figcaption>
+          </figure>
+        </div>
+        <div class="md:col-span-7">
+          <h2 class="font-display font-extrabold text-3xl md:text-4xl leading-[1.1] tracking-[-0.018em] mb-5">Who you'd be <span class="accent text-amberdk">dealing with</span></h2>
+          <div class="space-y-4 text-lg leading-relaxed text-stone max-w-[60ch]">
+            <p>We're two guys from Calgary who started Review Crew because the best tradespeople we know are terrible at answering their Google reviews. Not because they don't care. They're just on a roof, in a crawlspace, or driving to the next call.</p>
+            <p>So we do it for you. You'll always know who's writing your replies: one of us, and we read every one before it goes up. If you ever want to talk, you'll get Alex or Josh on the phone, not a call centre.</p>
+          </div>
+          <p class="mt-5 font-semibold text-navy">Alex &amp; Josh</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION: HOW IT WORKS (3 steps on a line)
+         ============================================================ -->
+    <section id="how" class="max-w-6xl mx-auto px-5 py-20 md:py-28 scroll-mt-16">
+      <h2 class="font-display font-extrabold text-3xl md:text-[2.75rem] leading-[1.1] tracking-[-0.018em] mb-4 max-w-xl">Three steps. You stay <span class="accent text-amberdk">in control.</span></h2>
+      <p class="text-stone text-lg mb-14 max-w-xl">You never hand over a password, and you can stop anytime.</p>
+
+      <ol class="relative grid md:grid-cols-3 gap-10 md:gap-8" data-reveal data-stagger>
+        <!-- the line connecting the steps (desktop) -->
+        <div class="hidden md:block absolute top-5 left-5 right-[29.6%] h-[2px] bg-amber/60 step-line" aria-hidden="true"></div>
+        <li class="relative">
+          <span class="relative z-10 grid place-items-center w-10 h-10 rounded-full bg-navy text-cream font-display font-bold mb-5">1</span>
+          <h3 class="font-display font-bold text-xl mb-2">We write 3 replies, free</h3>
+          <p class="text-stone leading-relaxed">Send us your business name. We reply to 3 of your unanswered reviews and send a short profile check. Paste them in yourself if you like.</p>
+        </li>
+        <li class="relative">
+          <span class="relative z-10 grid place-items-center w-10 h-10 rounded-full bg-navy text-cream font-display font-bold mb-5">2</span>
+          <h3 class="font-display font-bold text-xl mb-2">You add us as a Manager</h3>
+          <p class="text-stone leading-relaxed">Want us to keep going? Add our email as a Manager on your Google Business Profile. Two minutes, and one click to remove us.</p>
+        </li>
+        <li class="relative">
+          <span class="relative z-10 grid place-items-center w-10 h-10 rounded-full bg-amber text-navy font-display font-bold mb-5">3</span>
+          <h3 class="font-display font-bold text-xl mb-2">The crew handles it every week</h3>
+          <p class="text-stone leading-relaxed">Every new review answered within 48 hours, regular posts, current info, and a one-page report on the 1st of each month.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============================================================
+         SECTION: WHY REPLIES MATTER
+         ============================================================ -->
+    <section class="bg-sand/60 border-y border-line">
+      <div class="max-w-6xl mx-auto px-5 py-20 md:py-28 grid md:grid-cols-12 gap-12">
+        <div class="md:col-span-5">
+          <h2 class="font-display font-extrabold text-3xl md:text-[2.75rem] leading-[1.1] tracking-[-0.018em] mb-5">When the basement floods, they call whoever looks <span class="accent text-amberdk">most trustworthy.</span></h2>
+          <p class="text-stone text-lg leading-relaxed">They search, open your listing, and read your reviews. An unanswered complaint makes them wonder if anyone's there.</p>
+        </div>
+        <dl class="md:col-span-7 grid sm:grid-cols-2 gap-x-10 gap-y-10 md:pt-2">
+          <div class="border-t-2 border-navy pt-5">
+            <dt class="font-display font-bold text-lg mb-2">Customers read your replies</dt>
+            <dd class="text-stone leading-relaxed">A calm reply to a complaint about a late tech or a high quote often does more for the next customer than another 5-star review.</dd>
+          </div>
+          <div class="border-t-2 border-navy pt-5">
+            <dt class="font-display font-bold text-lg mb-2">Google favours active profiles</dt>
+            <dd class="text-stone leading-relaxed">Google's own tips for showing up higher in local results include complete info, photos, and replying to reviews.</dd>
+          </div>
+          <div class="border-t-2 border-navy pt-5">
+            <dt class="font-display font-bold text-lg mb-2">Thanked customers come back</dt>
+            <dd class="text-stone leading-relaxed">A personal thank-you turns one emergency call into the company they call every time, and recommend to the neighbours.</dd>
+          </div>
+          <div class="border-t-2 border-navy pt-5">
+            <dt class="font-display font-bold text-lg mb-2">You get your evenings back</dt>
+            <dd class="text-stone leading-relaxed">No more answering reviews from the truck at 9 p.m. It just gets done, every week.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION: PRICING (the 3 packages)
+         EDIT THIS: prices are in Canadian dollars. Change "CAD" if needed.
+         ============================================================ -->
+    <section id="pricing" class="max-w-6xl mx-auto px-5 py-20 md:py-28 scroll-mt-16">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-12">
+        <h2 class="font-display font-extrabold text-3xl md:text-[2.75rem] leading-[1.1] tracking-[-0.018em]">Simple <span class="accent text-amberdk">pricing</span></h2>
+        <p class="text-stone text-lg">Prices in CAD. No contracts, no setup fees.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 items-stretch">
+
+        <!-- PACKAGE 1: One-time cleanup -->
+        <div class="lift rounded-lg bg-white border border-line p-7 flex flex-col">
+          <h3 class="font-display font-bold text-lg">One-time cleanup</h3>
+          <p class="text-stone text-sm mt-1">Catch up on everything, once.</p>
+          <p class="mt-5 mb-6"><span class="font-display font-extrabold text-5xl num tracking-tight">$150</span> <span class="text-stone">once</span></p>
+          <ul class="space-y-3 text-[15px] mb-8 flex-1">
+            <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Replies to your last 20 unanswered reviews</li>
+            <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Rewritten business description</li>
+            <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Services and categories checked</li>
+            <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>5 common questions answered on your profile</li>
+            <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>A photo checklist for you to snap</li>
+          </ul>
+          <a href="#free-replies" class="block text-center border-2 border-navy hover:bg-navy hover:text-cream font-semibold py-3.5 rounded-md press">Start with 3 free replies</a>
+        </div>
+
+        <!-- PACKAGE 2: Monthly care (the main offer) -->
+        <div class="lift rounded-lg bg-navy text-cream p-7 flex flex-col md:-my-3 md:py-10">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="font-display font-bold text-lg">Monthly care</h3>
+            <span class="bg-amber text-navy text-xs font-bold px-2.5 py-1 rounded-full">Our main plan</span>
+          </div>
+          <p class="text-cream/70 text-sm mt-1">Never think about reviews again.</p>
+          <p class="mt-5 mb-6"><span class="font-display font-extrabold text-5xl num tracking-tight">$149</span> <span class="text-cream/70">/ month</span></p>
+          <ul class="space-y-3 text-[15px] mb-8 flex-1">
+            <li class="flex gap-2.5"><svg class="text-amber shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Every new review answered within 48 hours</li>
+            <li class="flex gap-2.5"><svg class="text-amber shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>4 posts on your profile each month</li>
+            <li class="flex gap-2.5"><svg class="text-amber shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Hours and info kept up to date</li>
+            <li class="flex gap-2.5"><svg class="text-amber shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>One-page report on the 1st of each month</li>
+            <li class="flex gap-2.5"><svg class="text-amber shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Cancel anytime</li>
+          </ul>
+          <a href="#free-replies" class="block text-center bg-amber hover:bg-[#E89A25] text-navy font-bold py-3.5 rounded-md press">Start with 3 free replies</a>
+        </div>
+
+        <!-- PACKAGE 3: Bundle -->
+        <div class="lift rounded-lg bg-white border border-line p-7 flex flex-col">
+          <h3 class="font-display font-bold text-lg">Cleanup + 3 months</h3>
+          <p class="text-stone text-sm mt-1">Both, paid upfront.</p>
+          <p class="mt-5 mb-6"><span class="font-display font-extrabold text-5xl num tracking-tight">$450</span> <span class="text-stone">once</span></p>
+          <ul class="space-y-3 text-[15px] mb-8 flex-1">
+            <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Everything in the one-time cleanup</li>
+            <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Plus 3 months of monthly care</li>
+            <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Save $147 compared to paying separately</li>
+          </ul>
+          <a href="#free-replies" class="block text-center border-2 border-navy hover:bg-navy hover:text-cream font-semibold py-3.5 rounded-md press">Start with 3 free replies</a>
+        </div>
+      </div>
+
+      <!-- What we'll never do (trust) -->
+      <div class="mt-16 rounded-lg border border-line bg-white/60 p-7 md:p-9">
+        <h3 class="font-display font-bold text-xl mb-6">What we'll never do</h3>
+        <ul class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-[15px]">
+          <li class="flex gap-3"><svg class="text-brick shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg><span><strong class="block">Ask for your password</strong><span class="text-stone">Manager access only. You own your profile.</span></span></li>
+          <li class="flex gap-3"><svg class="text-brick shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg><span><strong class="block">Write fake reviews</strong><span class="text-stone">It breaks Google's rules and can get you suspended.</span></span></li>
+          <li class="flex gap-3"><svg class="text-brick shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg><span><strong class="block">Argue with customers</strong><span class="text-stone">Every reply is calm, short, and takes problems offline.</span></span></li>
+          <li class="flex gap-3"><svg class="text-brick shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg><span><strong class="block">Promise rankings</strong><span class="text-stone">Nobody honestly can. We promise the work gets done.</span></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION: FAQ (click a question to open it)
+         To add a question: copy one whole <details>...</details> block and paste it below the last one.
+         ============================================================ -->
+    <section id="faq" class="bg-sand/60 border-y border-line scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-5 py-20 md:py-28 grid md:grid-cols-12 gap-10">
+        <h2 class="md:col-span-4 font-display font-extrabold text-3xl md:text-[2.75rem] leading-[1.1] tracking-[-0.018em]">Questions owners <span class="accent text-amberdk">ask</span></h2>
+
+        <div class="md:col-span-8 divide-y divide-line border-y border-line">
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              Do you need my Google password?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">No, and we'll never ask for it. Google lets you add someone as a "Manager" on your Business Profile. You add our email, we do the work, and you can remove us in one click. You stay the owner.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              Are the 3 free replies really free?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">Yes. Paste them in yourself and never hear from us again if you like. It's the easiest way to show you what we'd write for your business.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              Will the replies sound like me?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">That's the goal. Before we start, we have a 10-minute call to learn how you talk, how you sign off, and anything you never want said. You can approve replies at first if you'd like.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              Why not just use a review app?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">Apps are fine if you'll set them up and check them. Most owners don't. We're local people who do it for you, read every reply before it goes up, and fix the rest of your profile too.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              Are you a big agency?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">No. It's the two of us, Alex and Josh, in Calgary. You get the same people every time, and we only take on as many businesses as we can look after properly.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              Do you use AI?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">We use AI tools to help draft. A real person reads and edits every reply before it goes up, and checks names, services, and details.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              What about bad reviews?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">We reply calmly, thank them for the feedback, and invite them to call you directly. We never argue, blame the customer, or share private details. If a review breaks Google's rules, we'll show you how to report it.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              Can I cancel?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">Anytime. Monthly care is billed on the 1st with no contract. Tell us before the 1st and you won't be billed again.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              How do I pay?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">After you say yes, we email you a PayPal invoice from Review Crew. Pay it with any credit or debit card (no PayPal account needed) or with PayPal. The cleanup is paid before we start, and monthly care is billed on the 1st of each month.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex justify-between items-center gap-6 cursor-pointer font-display font-bold text-lg list-none">
+              Can you guarantee I'll rank #1?
+              <span class="faq-icon text-2xl text-amberdk shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-stone mt-3 leading-relaxed max-w-[62ch]">No, and be careful of anyone who says they can. We promise the work: every review answered within 48 hours, regular posts, and an up-to-date profile.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION: SIGN-UP FORM (get 3 free replies)
+         ============================================================ -->
+    <section id="free-replies" class="max-w-6xl mx-auto px-5 py-20 md:py-28 grid md:grid-cols-12 gap-10 md:gap-14 items-start scroll-mt-16">
+      <div class="md:col-span-5">
+        <h2 class="font-display font-extrabold text-3xl md:text-[2.75rem] leading-[1.1] tracking-[-0.018em] mb-5">Get 3 free replies to your <span class="accent text-amberdk">real reviews.</span></h2>
+        <p class="text-stone text-lg leading-relaxed mb-8">Tell us your business name. Within 1 business day we'll email you 3 replies to your unanswered Google reviews and a short check of your profile.</p>
+        <ul class="space-y-3 text-[15px]">
+          <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Free, no obligation</li>
+          <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Written for your actual reviews</li>
+          <li class="flex gap-2.5"><svg class="text-sage shrink-0 mt-0.5" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Yours to keep, even if you never hire us</li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-7 bg-white rounded-lg border border-line p-6 md:p-9">
+        <!--
+          ============================================================
+          LEAD FORM (powered by Formspree, free)
+          Connected to Formspree form "Review Crew leads" (ID mrpkqgrl).
+            1. Sign up free at formspree.io
+            2. Click "New form", name it "Review Crew leads"
+            3. Copy the address it gives you (looks like https://formspree.io/f/abcdwxyz)
+            4. Paste it below in place of https://formspree.io/f/mrpkqgrl
+          Every submission is emailed to you by Formspree, including the
+          visitor's Profile Check score if they used it.
+          ============================================================
+        -->
+        <form id="lead-form" action="https://formspree.io/f/mrpkqgrl" method="POST" class="space-y-5 scroll-mt-24" novalidate>
+          <div id="score-note" class="hidden rounded-md bg-sand/70 px-4 py-3 text-sm"></div>
+
+          <div>
+            <label for="business" class="block text-sm font-semibold mb-1.5">Business name (as it shows on Google)</label>
+            <input id="business" name="business_name" type="text" required autocomplete="organization" placeholder="e.g. Smith Plumbing & Heating"
+                   class="w-full rounded-md border border-line bg-cream/50 px-4 py-3 placeholder:text-stone/90 focus:outline-none focus:ring-2 focus:ring-amber focus:border-amber" />
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="town" class="block text-sm font-semibold mb-1.5">Town or city</label>
+              <input id="town" name="town" type="text" required autocomplete="address-level2" placeholder="e.g. Airdrie"
+                     class="w-full rounded-md border border-line bg-cream/50 px-4 py-3 placeholder:text-stone/90 focus:outline-none focus:ring-2 focus:ring-amber focus:border-amber" />
+            </div>
+            <div>
+              <label for="name" class="block text-sm font-semibold mb-1.5">Your name</label>
+              <input id="name" name="name" type="text" required autocomplete="name"
+                     class="w-full rounded-md border border-line bg-cream/50 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-amber focus:border-amber" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="email" class="block text-sm font-semibold mb-1.5">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email"
+                     class="w-full rounded-md border border-line bg-cream/50 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-amber focus:border-amber" />
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-semibold mb-1.5">Phone <span class="font-normal text-stone">(optional)</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel"
+                     class="w-full rounded-md border border-line bg-cream/50 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-amber focus:border-amber" />
+            </div>
+          </div>
+
+          <!-- Consent checkbox: proves they asked us to email them (good for CASL). Keep it. -->
+          <label class="flex gap-3 text-sm text-stone">
+            <input type="checkbox" name="consent" value="yes" required class="mt-0.5 h-6 w-6 shrink-0 accent-[#1E2B3A] cursor-pointer" />
+            <span>Yes, email me my free replies and occasional follow-ups about this service. I can unsubscribe anytime. See our <a href="privacy.html" class="underline underline-offset-2">privacy policy</a>.</span>
+          </label>
+
+          <!-- Hidden fields: spam trap, email subject, and the Profile Check score -->
+          <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" />
+          <input type="hidden" name="_subject" value="New free-replies request" />
+          <input type="hidden" name="profile_score" id="profile_score" value="not used" />
+
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-amber hover:bg-[#E89A25] disabled:opacity-60 disabled:cursor-wait text-navy font-bold py-4 rounded-md press">
+            Send me my 3 free replies
+            <svg class="arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+
+          <!-- Message shown after sending (filled in by the script at the bottom of this file) -->
+          <p id="form-status" class="text-sm text-center min-h-[1.25rem]" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       SECTION: FOOTER (contact details)
+       CASL / CAN-SPAM: keep a real mailing address and a way to reach you here.
+       ============================================================ -->
+  <footer class="bg-navy text-cream/80">
+    <div class="max-w-6xl mx-auto px-5 py-14 grid md:grid-cols-3 gap-10 text-[15px]">
+      <div>
+        <div class="flex items-center gap-2.5 mb-3">
+          <svg width="36" height="36" viewBox="0 0 120 120" aria-hidden="true"><path d="M20 70 C20 40 38 18 60 18 C82 18 100 40 100 70 Z" fill="#F2A93B"/>
+<path d="M53 19.5 C55 19 58 18.6 60 18.6 C62 18.6 65 19 67 19.5 L67 62 a7 7 0 0 1 -14 0 Z" fill="#F8C978"/>
+<path d="M12 68 H108 a8 8 0 0 1 0 16 H48 L28 102 V84 H12 a8 8 0 0 1 0-16 Z" fill="#F2A93B"/></svg>
+          <!-- EDIT THIS: business name -->
+          <p class="font-display text-2xl font-extrabold tracking-[-0.035em] text-cream">review <span class="text-amber">crew</span></p>
+        </div>
+        <p>Google review care for Calgary trades.<br />Alex Polukeyev &amp; Josh Boutilier</p>
+      </div>
+      <div>
+        <p class="font-semibold text-cream mb-2">Call, text or email</p>
+        <!-- Business phone and email -->
+        <p><a href="tel:+14036060900" class="inline-block py-1 text-xl font-semibold text-cream hover:text-amber underline-offset-4 hover:underline">403-606-0900</a></p>
+        <p><a href="mailto:reviewcrew.calgary@gmail.com" class="inline-block py-1 hover:text-amber underline-offset-4 hover:underline">reviewcrew.calgary@gmail.com</a></p>
+        <p class="mt-1">Alex or Josh answers, not a call centre.</p>
+      </div>
+      <div>
+        <p class="font-semibold text-cream mb-2">Service area</p>
+        <p>Calgary, Airdrie, Cochrane,<br />Okotoks and Chestermere</p>
+      </div>
+    </div>
+    <div class="border-t border-cream/10">
+      <div class="max-w-6xl mx-auto px-5 py-5 text-sm text-cream/60 flex flex-col sm:flex-row justify-between gap-2">
+        <!-- EDIT THIS: business name and year -->
+        <p>&copy; 2026 Review Crew. Not affiliated with Google.</p>
+        <p><a href="privacy.html" class="underline underline-offset-4 hover:text-amber">Privacy</a> &middot; <a href="terms.html" class="underline underline-offset-4 hover:text-amber">Terms</a> &middot; To unsubscribe, reply "stop" to any email.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!--
+    ================================================================
+    SCRIPTS. You don't need to change anything below,
+    except your email in the error message (marked EDIT THIS).
+    ================================================================
+  -->
+  <script>
+    /* ---------- PROFILE CHECK: works out the score live ---------- */
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const form = $('check-form');
+      const dial = $('dial');
+      const CIRC = 339.3;
+
+      // The score number counts to its new value instead of jumping
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function countTo(el, target) {
+        const from = Number(el.textContent) || 0;
+        if (reduceMotion || from === target) { el.textContent = target; return; }
+        const t0 = performance.now(), dur = 320;
+        cancelAnimationFrame(el._raf);
+        const step = (t) => {
+          const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(from + (target - from) * e);
+          if (p < 1) el._raf = requestAnimationFrame(step);
+        };
+        el._raf = requestAnimationFrame(step);
+      }
+
+      function picked(name) {
+        const el = form.querySelector('input[name="' + name + '"]:checked');
+        return el ? Number(el.value) : 0;
+      }
+
+      function update() {
+        const reviews = Number($('q-reviews').value);
+        const unanswered = Number($('q-unanswered').value);
+        $('o-reviews').textContent = reviews >= 300 ? '300+' : reviews;
+        $('o-unanswered').textContent = unanswered;
+
+        // Points (out of 100). A rough guide, not Google's formula.
+        const parts = [
+          { key: 'replies', got: (10 - unanswered) * 4, max: 40,
+            fix: unanswered + ' of your last 10 reviews have no reply. New customers read these first, so answer every one, starting with any complaints.' },
+          { key: 'posts', got: picked('post'), max: 15,
+            fix: 'Post an update at least monthly: a recent job photo, a seasonal tip, or an offer. It shows the business is active.' },
+          { key: 'photos', got: picked('photos'), max: 15,
+            fix: 'Add more real photos: your truck, your team, and before-and-after jobs. Aim for 30 or more.' },
+          { key: 'desc', got: picked('desc'), max: 15,
+            fix: 'Write a full description: what you fix, the areas you serve, and whether you take emergency calls.' },
+          { key: 'hours', got: picked('hours'), max: 10,
+            fix: 'Check your hours, including holidays and after-hours emergency service. Wrong hours lose calls.' },
+          { key: 'volume', got: reviews >= 50 ? 5 : reviews >= 20 ? 3 : 1, max: 5,
+            fix: 'Ask happy customers for a review after every job. A text with your review link right after the job works best.' }
+        ];
+
+        const score = parts.reduce((sum, p) => sum + p.got, 0);
+        countTo($('score'), score);
+        $('score-mini').textContent = score;
+        dial.style.strokeDashoffset = CIRC * (1 - score / 100);
+
+        let verdict, color;
+        if (score >= 80)      { verdict = 'In good shape'; color = '#8FC9A0'; }
+        else if (score >= 60) { verdict = 'Leaving calls on the table'; color = '#F2A93B'; }
+        else                  { verdict = 'Needs attention'; color = '#F08A73'; }
+        $('verdict').textContent = verdict;
+        $('verdict').style.color = color;
+        dial.style.stroke = color;
+
+        // The 3 areas losing the most points
+        const fixes = parts.map(p => ({ ...p, lost: p.max - p.got }))
+                           .filter(p => p.lost > 0)
+                           .sort((a, b) => b.lost - a.lost)
+                           .slice(0, 3);
+        const list = $('fixes');
+        list.innerHTML = '';
+        if (fixes.length === 0) {
+          const li = document.createElement('li');
+          li.textContent = 'Nothing big to fix. Keep replying to every new review within a couple of days.';
+          list.appendChild(li);
+        } else {
+          fixes.forEach((f, i) => {
+            const li = document.createElement('li');
+            li.className = 'flex gap-3';
+            li.innerHTML = '<span class="num shrink-0 grid place-items-center w-6 h-6 rounded-full bg-cream/10 text-amber text-sm font-bold">' + (i + 1) + '</span><span></span>';
+            li.lastChild.textContent = f.fix;
+            list.appendChild(li);
+          });
+        }
+
+        // Copy the result into the sign-up form
+        $('profile_score').value = score + '/100 (' + verdict + '), ' + unanswered + ' of last 10 unanswered';
+        return { score, verdict };
+      }
+
+      form.addEventListener('input', update);
+      form.addEventListener('change', update);
+      update();
+
+      // "Fix it" button: show the score above the sign-up form
+      $('check-cta').addEventListener('click', function (e) {
+        const r = update();
+        const note = $('score-note');
+        note.textContent = 'Your profile score: ' + r.score + '/100 (' + r.verdict + '). We\'ll include fixes for it with your 3 free replies.';
+        note.classList.remove('hidden');
+        // On phones, jump straight to the form (the heading sits above it there)
+        if (window.innerWidth < 768) {
+          e.preventDefault();
+          document.getElementById('lead-form').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+        }
+        setTimeout(() => $('business').focus({ preventScroll: true }), 600);
+      });
+    })();
+
+
+    /* ---------- MOTION: reveals, tilt, header, score count-up ---------- */
+    (function () {
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Mark blocks to reveal on scroll (headings, intros, and main blocks of each section)
+      const auto = document.querySelectorAll('main section h2, main section h2 + p, #check form, #result, #pricing .grid > div, #pricing .mt-16, #faq .divide-y, #free-replies > div, main dl > div, main section figure:not(#tilt)');
+      auto.forEach(el => { if (!el.closest('[data-reveal]')) el.setAttribute('data-reveal', ''); });
+      // Non-uniform delays for groups, so they cascade instead of marching
+      const delays = [0, 90, 160, 220, 270, 310];
+      document.querySelectorAll('#pricing .grid > div, main dl > div').forEach(el => {
+        const i = Array.from(el.parentElement.children).indexOf(el);
+        el.style.setProperty('--d', delays[Math.min(i, delays.length - 1)] + 'ms');
+      });
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => entries.forEach(e => {
+          if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+        }), { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+        document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+      } else {
+        document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('is-in'));
+      }
+
+      // Header gets a soft shadow once you scroll
+      const header = document.querySelector('header');
+      const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+      // Hero card tilts toward the mouse (mouse/trackpad only), easing toward the target each frame
+      const card = document.getElementById('tilt');
+      if (card && !reduce && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        let tx = 0, ty = 0, x = 0, y = 0, raf = null;
+        const tick = () => {
+          x += (tx - x) * 0.08; y += (ty - y) * 0.08;
+          card.style.setProperty('--rx', y.toFixed(2) + 'deg'); card.style.setProperty('--ry', x.toFixed(2) + 'deg');
+          raf = (Math.abs(tx - x) > 0.01 || Math.abs(ty - y) > 0.01) ? requestAnimationFrame(tick) : null;
+        };
+        const start = () => { if (!raf) raf = requestAnimationFrame(tick); };
+        card.parentElement.addEventListener('pointermove', e => {
+          const r = card.getBoundingClientRect();
+          tx = ((e.clientX - r.left) / r.width - 0.5) * 8;
+          ty = -((e.clientY - r.top) / r.height - 0.5) * 8;
+          start();
+        });
+        card.parentElement.addEventListener('pointerleave', () => { tx = 0; ty = 0; start(); });
+      }
+    })();
+
+    /* ---------- SIGN-UP FORM: sends without leaving the page ---------- */
+    (function () {
+      const form = document.getElementById('lead-form');
+      const statusEl = document.getElementById('form-status');
+      const button = form.querySelector('button[type="submit"]');
+      const buttonHTML = button.innerHTML;
+
+      function say(text, ok) {
+        statusEl.className = 'text-sm text-center font-semibold ' + (ok ? 'text-sage' : 'text-brick');
+        statusEl.textContent = text;
+      }
+
+      /* Limit: 3 requests per device, so nobody can keep switching emails to get more free replies.
+         Remembered in the browser (plus a cookie as backup). Change MAX_SENDS to adjust. */
+      const MAX_SENDS = 3;
+      const KEY = 'rc_sends';
+      function readCount() {
+        let n = 0;
+        try { n = parseInt(localStorage.getItem(KEY) || '0', 10) || 0; } catch (e) {}
+        const m = document.cookie.match(/(?:^|; )rc_sends=(\d+)/);
+        return Math.max(n, m ? parseInt(m[1], 10) : 0);
+      }
+      function saveCount(n) {
+        try { localStorage.setItem(KEY, String(n)); } catch (e) {}
+        document.cookie = 'rc_sends=' + n + '; max-age=31536000; path=/; SameSite=Lax';
+      }
+      function deviceId() {
+        let id = '';
+        try { id = localStorage.getItem('rc_device') || ''; } catch (e) {}
+        if (!id) {
+          const m = document.cookie.match(/(?:^|; )rc_device=([\w-]+)/);
+          id = m ? m[1] : Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+        }
+        try { localStorage.setItem('rc_device', id); } catch (e) {}
+        document.cookie = 'rc_device=' + id + '; max-age=31536000; path=/; SameSite=Lax';
+        return id;
+      }
+      const limitMsg = "You've already sent " + MAX_SENDS + " requests from this device. To ask for more, call or text 403-606-0900 or email reviewcrew.calgary@gmail.com.";
+      function lockIfDone() {
+        if (readCount() >= MAX_SENDS) { button.disabled = true; say(limitMsg, false); return true; }
+        return false;
+      }
+      lockIfDone();
+
+      form.addEventListener('submit', async function (event) {
+        event.preventDefault();
+        if (lockIfDone()) return;
+
+        // Check required fields and point to the first missing one
+        const missing = Array.from(form.querySelectorAll('[required]')).find(el =>
+          el.type === 'checkbox' ? !el.checked : !el.value.trim() || (el.type === 'email' && !el.checkValidity()));
+        if (missing) {
+          say(missing.type === 'checkbox' ? 'Please tick the box so we can email your replies.'
+              : missing.type === 'email' ? 'Please check your email address.'
+              : 'Please fill in: ' + form.querySelector('label[for="' + missing.id + '"]').textContent.replace(/\(.*\)/, '').trim() + '.', false);
+          missing.focus();
+          return;
+        }
+
+        // Not set up yet? Warn instead of failing quietly.
+        if (form.action.includes('YOUR_FORM_ID')) {
+          say('Form not connected yet: add your Formspree ID in the code.', false);
+          return;
+        }
+
+        button.disabled = true;
+        button.textContent = 'Sending...';
+        try {
+          const data = new FormData(form);
+          data.append('device_id', deviceId());
+          data.append('request_number_from_device', String(readCount() + 1));
+          const response = await fetch(form.action, {
+            method: 'POST',
+            body: data,
+            headers: { 'Accept': 'application/json' }
+          });
+          if (!response.ok) throw new Error('Form error');
+          saveCount(readCount() + 1);
+          form.reset();
+          document.getElementById('score-note').classList.add('hidden');
+          say("Thanks! We'll email your 3 free replies within 1 business day.", true);
+        } catch (error) {
+          // EDIT THIS: your email in the message below
+          say('That didn\'t send. Please try again, or call or text us at 403-606-0900, or email reviewcrew.calgary@gmail.com.', false);
+        } finally {
+          button.innerHTML = buttonHTML;
+          button.disabled = readCount() >= MAX_SENDS;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

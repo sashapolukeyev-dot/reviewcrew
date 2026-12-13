@@ -1,0 +1,5 @@
+# Web address: free Cloudflare Pages address. Change it here if the address changes
+User-agent: *
+Allow: /
+
+Sitemap: https://reviewcrew.pages.dev/sitemap.xml

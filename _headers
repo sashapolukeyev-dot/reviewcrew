@@ -1,0 +1,8 @@
+# Cloudflare Pages reads this file and adds these security settings to every page.
+# Cloudflare already forces HTTPS; the first line tells browsers to always use it.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
