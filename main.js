@@ -87,6 +87,8 @@
     return { score, verdict };
   }
 
+  // The check form never sends anything; pressing Enter just recalculates
+  form.addEventListener('submit', (e) => { e.preventDefault(); update(); });
   form.addEventListener('input', update);
   form.addEventListener('change', update);
   update();
