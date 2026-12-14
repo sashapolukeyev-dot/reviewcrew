@@ -3,7 +3,7 @@
 module.exports = {
   // Hover styles only on mouse/trackpad, so taps on phones don't leave things stuck "hovered"
   future: { hoverOnlyWhenSupported: true },
-  content: ['./*.html'],
+  content: ['./*.html', './main.js'],
   theme: {
     extend: {
       colors: {
